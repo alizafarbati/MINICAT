@@ -1,7 +1,11 @@
 *.o
 *.log
 test_port*
+*.err
 
 /minicat
+/minicat_ssl
+/minicat_asan
+/minicat_debug
 /tests/.tests/
-*.err
+/.tests/
