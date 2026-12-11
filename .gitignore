@@ -9,3 +9,7 @@ test_port*
 /minicat_debug
 /tests/.tests/
 /.tests/
+# Environment / secrets
+.env
+.env.*
+!.env.example
